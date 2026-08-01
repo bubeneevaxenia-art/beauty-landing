@@ -1,0 +1,745 @@
+/* Сбрасываем стандартные отступы браузера */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Плавная прокрутка по странице */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Общие настройки страницы */
+body {
+    font-family: Arial, sans-serif;
+    color: #322b2b;
+    background-color: #fffaf8;
+    line-height: 1.6;
+}
+
+/* Настройки изображений */
+img {
+    display: block;
+    width: 100%;
+}
+
+/* Настройки ссылок */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Основной контейнер */
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* Общие отступы разделов */
+.section {
+    padding: 100px 0;
+}
+
+/* Маленькая надпись над заголовком */
+.section-label {
+    margin-bottom: 12px;
+    color: #b76e79;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Заголовки разделов */
+h2 {
+    max-width: 750px;
+    margin-bottom: 20px;
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+/* Описание раздела */
+.section-description {
+    max-width: 650px;
+    margin-bottom: 45px;
+    color: #716767;
+    font-size: 18px;
+}
+
+/* Шапка сайта */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgba(255, 250, 248, 0.96);
+    border-bottom: 1px solid #eadfda;
+}
+
+/* Содержимое шапки */
+.header-container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* Логотип */
+.logo,
+.footer-logo {
+    color: #9b5361;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Меню */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Ссылки меню */
+.navigation a {
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+/* Эффект при наведении на ссылку */
+.navigation a:hover {
+    color: #b76e79;
+}
+
+/* Кнопка в шапке */
+.header-button {
+    padding: 12px 22px;
+    color: white;
+    background-color: #b76e79;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Эффект при наведении на кнопку */
+.header-button:hover {
+    background-color: #965763;
+    transform: translateY(-2px);
+}
+
+/* Главный экран */
+.hero {
+    padding: 70px 0 90px;
+    background: linear-gradient(
+        90deg,
+        #fff5f1 0%,
+        #fffaf8 55%,
+        #f6e8e3 100%
+    );
+}
+
+/* Две колонки главного экрана */
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* Маленькая подпись */
+.hero-label {
+    margin-bottom: 20px;
+    color: #b76e79;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Главный заголовок */
+.hero h1 {
+    max-width: 700px;
+    margin-bottom: 25px;
+    font-family: Georgia, serif;
+    font-size: 62px;
+    line-height: 1.08;
+}
+
+/* Текст главного экрана */
+.hero-text {
+    max-width: 600px;
+    margin-bottom: 35px;
+    color: #716767;
+    font-size: 20px;
+}
+
+/* Контейнер кнопок */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+/* Главная кнопка */
+.main-button {
+    display: inline-block;
+    padding: 16px 26px;
+    color: white;
+    background-color: #b76e79;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Эффект главной кнопки */
+.main-button:hover {
+    background-color: #965763;
+    transform: translateY(-3px);
+}
+
+/* Дополнительная кнопка */
+.secondary-button {
+    display: inline-block;
+    padding: 15px 26px;
+    background-color: transparent;
+    border: 1px solid #b76e79;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Эффект дополнительной кнопки */
+.secondary-button:hover {
+    color: white;
+    background-color: #b76e79;
+}
+
+/* Цифры на главном экране */
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.hero-features div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-features strong {
+    color: #9b5361;
+    font-size: 25px;
+}
+
+.hero-features span {
+    color: #716767;
+    font-size: 14px;
+}
+
+/* Главное изображение */
+.hero-image img {
+    height: 610px;
+    object-fit: cover;
+    border-radius: 220px 220px 25px 25px;
+    box-shadow: 0 25px 60px rgba(80, 45, 45, 0.18);
+}
+
+/* Сетка услуг */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Карточка услуги */
+.service-card {
+    padding: 32px 25px;
+    background-color: white;
+    border: 1px solid #eee2dd;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(80, 45, 45, 0.06);
+    transition: 0.3s ease;
+}
+
+/* Эффект карточки */
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 45px rgba(80, 45, 45, 0.12);
+}
+
+/* Значок услуги */
+.service-icon {
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+/* Название услуги */
+.service-card h3 {
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+/* Описание услуги */
+.service-card p {
+    min-height: 85px;
+    margin-bottom: 20px;
+    color: #716767;
+}
+
+/* Цена услуги */
+.service-price {
+    color: #9b5361;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* Блок со скидкой */
+.discount-section {
+    padding: 65px 0;
+    color: white;
+    background-color: #9b5361;
+}
+
+/* Содержимое блока со скидкой */
+.discount-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Подпись блока скидки */
+.discount-label {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.discount-section h2 {
+    margin-bottom: 15px;
+}
+
+.discount-section p {
+    max-width: 700px;
+}
+
+/* Светлая кнопка */
+.light-button {
+    flex-shrink: 0;
+    padding: 16px 26px;
+    color: #9b5361;
+    background-color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Эффект светлой кнопки */
+.light-button:hover {
+    transform: translateY(-3px);
+}
+
+/* Блок о салоне */
+.about {
+    background-color: white;
+}
+
+/* Две колонки блока о салоне */
+.about-container {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+/* Изображение в блоке о салоне */
+.about-image img {
+    height: 570px;
+    object-fit: cover;
+    border-radius: 25px 180px 25px 25px;
+}
+
+/* Текст о салоне */
+.about-content p {
+    max-width: 650px;
+    margin-bottom: 18px;
+    color: #716767;
+    font-size: 17px;
+}
+
+/* Список преимуществ */
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+    list-style: none;
+}
+
+.advantages-list li {
+    position: relative;
+    padding-left: 28px;
+    font-weight: bold;
+}
+
+/* Галочка перед преимуществами */
+.advantages-list li::before {
+    position: absolute;
+    left: 0;
+    content: "✓";
+    color: #b76e79;
+}
+
+/* Раздел преимуществ */
+.advantages {
+    background-color: #f8eeea;
+}
+
+/* Сетка преимуществ */
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+/* Карточка преимущества */
+.advantage-card {
+    padding: 35px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+/* Номер преимущества */
+.advantage-card span {
+    display: block;
+    margin-bottom: 25px;
+    color: #d6a0a9;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.advantage-card h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.advantage-card p {
+    color: #716767;
+}
+
+/* Раздел отзывов */
+.reviews {
+    background-color: white;
+}
+
+/* Сетка отзывов */
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+/* Карточка отзыва */
+.review-card {
+    padding: 32px;
+    background-color: #fffaf8;
+    border: 1px solid #eee2dd;
+    border-radius: 20px;
+}
+
+/* Звёзды */
+.stars {
+    margin-bottom: 20px;
+    color: #d39a52;
+    letter-spacing: 3px;
+}
+
+/* Текст отзыва */
+.review-card > p {
+    min-height: 130px;
+    color: #5f5656;
+    font-size: 17px;
+}
+
+/* Автор отзыва */
+.review-author {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.review-author span {
+    color: #8b8181;
+    font-size: 14px;
+}
+
+/* Раздел контактов */
+.contacts {
+    background-color: #f8eeea;
+}
+
+/* Две колонки контактов */
+.contacts-container {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: start;
+    gap: 70px;
+}
+
+/* Текст в контактах */
+.contacts-content > p {
+    max-width: 580px;
+    margin-bottom: 30px;
+    color: #716767;
+    font-size: 17px;
+}
+
+/* Отдельный контакт */
+.contact-item {
+    margin-bottom: 22px;
+}
+
+/* Название контакта */
+.contact-item span {
+    display: block;
+    margin-bottom: 5px;
+    color: #9b5361;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-item a,
+.contact-item p {
+    color: #322b2b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Форма записи */
+.contact-form {
+    padding: 40px;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(80, 45, 45, 0.1);
+}
+
+/* Заголовок формы */
+.contact-form h3 {
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+/* Подписи полей формы */
+.contact-form label {
+    display: block;
+    margin: 17px 0 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Поля формы */
+.contact-form input,
+.contact-form select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #d9ceca;
+    border-radius: 10px;
+    outline: none;
+    font: inherit;
+}
+
+/* Активное поле формы */
+.contact-form input:focus,
+.contact-form select:focus {
+    border-color: #b76e79;
+    box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.12);
+}
+
+/* Кнопка формы */
+.form-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    color: white;
+    background-color: #b76e79;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* Эффект кнопки формы */
+.form-button:hover {
+    background-color: #965763;
+}
+
+/* Примечание под формой */
+.form-note {
+    margin-top: 14px;
+    color: #8b8181;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Подвал сайта */
+.footer {
+    padding: 30px 0;
+    color: white;
+    background-color: #332b2b;
+}
+
+/* Содержимое подвала */
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer p {
+    color: #d8cece;
+    font-size: 14px;
+}
+
+/* Адаптация для планшета */
+@media (max-width: 1000px) {
+    .navigation {
+        display: none;
+    }
+
+    .hero-container,
+    .about-container,
+    .contacts-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        order: 1;
+    }
+
+    .hero-image {
+        order: 2;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-image img {
+        height: 500px;
+        border-radius: 25px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advantages-grid,
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 500px;
+        border-radius: 25px;
+    }
+}
+
+/* Адаптация для телефона */
+@media (max-width: 650px) {
+    .section {
+        padding: 70px 0;
+    }
+
+    .header-container {
+        min-height: 68px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .header-button {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 0 70px;
+    }
+
+    .hero-container {
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-text {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .main-button,
+    .secondary-button,
+    .light-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-features {
+        gap: 20px;
+    }
+
+    .hero-image img,
+    .about-image img {
+        height: 380px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card p {
+        min-height: auto;
+    }
+
+    .discount-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .advantages-list {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 28px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
